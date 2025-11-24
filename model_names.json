@@ -1,0 +1,18 @@
+ {
+    "BERT + RF": {
+        "color": "#95AAD3",
+        "label": "Encoders (Frozen BERT, NYUTron)"
+    },
+    "NYUTron + RF": {
+        "color": "#95AAD3",
+        "label": "Encoders (Frozen BERT, NYUTron)"
+    },
+    "Llama": {
+        "color": "#D6C1E8",
+        "label": "Generative (Frozen Llama, MedGemma)"
+    },
+    "MedGemma": {
+        "color": "#D6C1E8",
+        "label": "Generative (Frozen Llama, MedGemma)"
+    }
+}
